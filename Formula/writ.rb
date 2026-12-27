@@ -1,26 +1,26 @@
 class Writ < Formula
   desc "AI-native version control for agentic systems"
   homepage "https://github.com/andrew-garfield101/writ"
-  version "0.4.6"
+  version "0.4.7"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/andrew-garfield101/writ/releases/download/v#{version}/writ-aarch64-apple-darwin.tar.gz"
-      sha256 "5096cb0990a7e4541dc007fe8dad0a100bfadcde6f63c6af3da1641a8a4cc220"
+      sha256 "6f77a443772d5119640e595b29f1ddb8bf152f3eafdc17efa0e4fb13539ac6ee"
     else
       url "https://github.com/andrew-garfield101/writ/releases/download/v#{version}/writ-x86_64-apple-darwin.tar.gz"
-      sha256 "eaf93049681f6375e1b08d557fc382b0691279fb0aab7403ff9ce3dbacee7874"
+      sha256 "046c96cd75bb2460d95f84857f9191513b658a93e13e1265d09f6db00f7cc235"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/andrew-garfield101/writ/releases/download/v#{version}/writ-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "da017d6997bad21a0d548d87381955a93de483e6c2554e6b505f8f194cfa4e05"
+      sha256 "6e507c4356e304397ed6e67fb3d9a5b5b22e506fa74daa0468130835f51cfe53"
     else
       url "https://github.com/andrew-garfield101/writ/releases/download/v#{version}/writ-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "761eba4ff4735b388762635d7e590a09af681bbdbd2ec7adc1b5efebffe6c6b7"
+      sha256 "2557f071789e7319e8aa171041f3d909789a3727bc4f090d58b5b3d75f34a98c"
     end
   end
 
